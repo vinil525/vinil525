@@ -81,6 +81,7 @@ flowchart LR
 
 ### Verified ServiceNow & Enterprise Credentials
 
+- **Validate my certificates:** `Vinilreddy.yeruva@gmail.com`
 - **ServiceNow CIS – Discovery** &middot; **CIS – Service Mapping** &middot; **CIS – Data Foundations (CMDB & CSDM)**
 - **ServiceNow Certified Application Developer (CAD)** &middot; **Certified System Administrator (CSA)** &middot; **Configure the CMDB**
 - **ITIL Certified** &middot; **HP Certification on uCMDB** &middot; **Google Cloud Generative AI Fundamentals**
